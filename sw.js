@@ -1,15 +1,15 @@
 // Increment this version when you change files
-const CACHE_VERSION = "v1";
+const CACHE_VERSION = "v2";
 const CACHE_NAME = `wasmpass-cache-${CACHE_VERSION}`;
 
 const ASSETS = [
-  "/",                   // root (allows index resolution)
-  "/app.js",             // WASM loader
-  "/sw-register.js",     // service worker registration
-  "/genpass.wasm",       // WebAssembly binary
-  "/manifest.webmanifest", // PWA manifest
-  "/style.css",          // styles
-  "/icon.webp"           // app icon
+  "./",                   // root (allows index resolution)
+  "./app.js",             // WASM loader
+  "./sw-register.js",     // service worker registration
+  "./genpass.wasm",       // WebAssembly binary
+  "./manifest.webmanifest", // PWA manifest
+  "./style.css",          // styles
+  "./icon.webp"           // app icon
 ];
 
 // Install: pre-cache essential assets
